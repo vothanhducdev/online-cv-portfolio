@@ -1,0 +1,192 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, serif;
+  background-color: #e9e9e9;
+}
+
+.container {
+  width: 1400px;
+  padding: 8px;
+}
+
+.sidebar {
+  float: left;
+  width: 435px;
+  background-color: white;
+  box-shadow: 0 0 15px gray;
+  position: relative;
+}
+
+.clear {
+  clear: both;
+}
+
+.avatar {
+  width: 100%;
+}
+
+.author {
+  font-size: 36px;
+  top: 240px;
+  left: 20px;
+  position: absolute;
+  color: black;
+}
+
+.info,
+.skills,
+.languages {
+  padding: 20px;
+}
+
+.info p,
+.skills p,
+.languages p {
+  color: #757575;
+}
+
+.fa-solid {
+  color: #009688;
+  margin-right: 15px;
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.container-lang,
+.container-skill {
+  border-radius: 100px;
+  background-color: #f1f1f1;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.skill,
+.lang {
+  border-radius: 100px;
+  background-color: #009688;
+  color: white;
+  padding: 3px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.sidebar .lang {
+  background-color: #009688;
+  padding: 5px;
+  color: #009688;
+}
+
+.adobe-photoshop {
+  width: 90%;
+}
+
+.photography {
+  width: 80%;
+}
+
+.illustrator {
+  width: 75%;
+}
+
+.media {
+  width: 50%;
+}
+
+.english {
+  width: 100%;
+}
+
+.spanish {
+  width: 50%;
+}
+
+.german {
+  width: 30%;
+}
+
+hr {
+  width: 95%;
+  border: 1px solid #eeeeee;
+}
+
+.content {
+  float: left;
+  margin-left: 20px;
+  width: 800px;
+}
+
+.content .box {
+  background-color: white;
+  padding: 5px;
+  box-shadow: 0 0 15px gray;
+}
+
+.content .box-content {
+  padding: 15px;
+}
+
+.content .fa-solid {
+  font-size: 36px;
+}
+
+.content .box-heading {
+  font-size: 30px;
+  color: #757575;
+  margin-top: 20px;
+}
+
+.content .box-content .position {
+  color: #757575;
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.content .box-content .fa-solid {
+  font-size: 18px;
+}
+
+.content .box-content .working-period {
+  color: #009688;
+}
+
+.current {
+  background-color: #009688;
+  color: white;
+  border-radius: 10px;
+  padding: 3px 7px 3px 7px;
+}
+
+.content .box-content .working-details {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.content .education {
+  margin-top: 20px;
+}
+
+footer {
+  background-color: #009688;
+  color: white;
+  text-align: center;
+  padding: 24px;
+  font-size: 15px;
+}
+
+footer a {
+  color: white;
+}
+
+footer .brands {
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
